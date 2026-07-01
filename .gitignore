@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Pipeline intermediate state (regenerated every run)
+**/backend/shared_memory/db/
+**/backend/shared_memory/parsed_jsons/
+
+# Keep: parsers/resume_parser/raw_json/ (committed so the resume source works
+# without Node) and shared_memory/output_*.json (the produced sample output).
+personal/
